@@ -25,7 +25,7 @@
     "cta": "בואו נדבר",
     "credentialsLabel": "אישורים",
     "credential1": "10+ שנות ניסיון בספריות רפואיות אקדמיות וב-HealthTech",
-    "credential2": "4 פרסומים שעברו עמיתים ב-PubMed",
+    "credential2": "4 סקירות שיטתיות שעברו ביקורת עמיתים ונמצאות ב-PubMed",
     "credential3": "רקע קליני כפרמדיק",
     "established": "פעיל מ-2014 · ישראל"
   },
@@ -53,7 +53,7 @@
     },
     "researchConsultation": {
       "title": "ייעוץ מחקרי",
-      "description": "תמיכה בקבלת החלטות קליניות ומקצועיות מבוססות עדויות, אסטרטגיית מחקר והערכת עדויות."
+      "description": "איתור והערכה של עדויות לשאלות מחקר ולמקבלי החלטות, ותכנון אסטרטגיית מחקר."
     },
     "training": {
       "title": "הדרכות וסדנאות",
@@ -75,43 +75,17 @@
     "subtitle": "RefDesk — פלטפורמת AI לסקירות שיטתיות, מרעיון ראשוני ועד שאלת מחקר שניתן לפרסם",
     "productName": "RefDesk",
     "tagline": "מרעיון מעורפל לשאלת מחקר שניתן לפרסם",
-    "description": "מערכת מקצה-לקצה המלווה חוקרים, סטודנטים ומוסדות בכל שלבי הסקירה השיטתית — מניסוח שאלת המחקר ועד בחירת כתב העת לפרסום.",
+    "description": "RefDesk עוזר לחוקרים לעבור מרעיון ראשוני לשאלת מחקר מובנית ולאסטרטגיית חיפוש, ומתאים לשאלה את מסגרת המחקר הנכונה במקום להניח שהכול PICO.",
     "betaBadge": "גרסת בטא — בהזמנה בלבד",
-    "stagesHeading": "שלבי המערכת",
-    "stages": {
-      "question": {
-        "name": "ניסוח שאלת מחקר",
-        "description": "ניסוח מונחה-AI ב-12 מסגרות ראיות (PICO, SPIDER, CoCoPop ועוד) — המערכת בוחרת את המסגרת המתאימה אוטומטית."
-      },
-      "scoping": {
-        "name": "סקירה מקדימה",
-        "description": "ניתוח נוף המחקר דרך OpenAlex — היקף המאמרים, כתבי עת מובילים וישימות לפני מעבר לסקירה מלאה."
-      },
-      "strategy": {
-        "name": "אסטרטגיית חיפוש",
-        "description": "שאילתות מותאמות ל-PubMed, Scopus, CINAHL ו-Embase עם מונחי MeSH ו-Emtree מאומתים."
-      },
-      "screening": {
-        "name": "סינון ספרות",
-        "description": "סינון תקצירים וטקסט מלא בסיוע AI עם תיעוד PRISMA וניהול קריטריוני הכללה/הדרה."
-      },
-      "journal": {
-        "name": "בחירת כתב עת",
-        "description": "דירוג כתבי עת לפי התאמת תחום, impact factor ומדיניות open access בהתאם לשאלת המחקר."
-      }
-    },
-    "frameworksHeading": "מסגרות מחקר נתמכות",
-    "freeTier": "חינם",
-    "proTier": "Pro",
-    "cta": "היכנסו ל-RefDesk"
+    "cta": "להכיר את RefDesk"
   },
   "picoDemo": {
-    "heading": "נסו: בורר מסגרת לשאלת מחקר",
-    "subtitle": "בחרו נושא — RefDesk מסווג אותו למסגרת המתאימה בזמן אמת.",
+    "heading": "דוגמה: כך RefDesk מפרק שאלה",
+    "subtitle": "בחרו נושא מסקירה שפורסמה וראו לאיזו מסגרת הוא מתאים ולמה.",
     "pickLabel": "נושאי דוגמה מסקירות שיטתיות אמיתיות",
     "emptyState": "← בחרו נושא כדי לראות איך RefDesk מפרק אותו.",
-    "disclaimer": "פלט הדגמה. RefDesk תומך ב-12 מסגרות.",
-    "ctaInRefDesk": "הריצו ב-RefDesk",
+    "disclaimer": "דוגמה שהוכנה מראש. ב-RefDesk המערכת מנתחת את השאלה שלכם.",
+    "ctaInRefDesk": "ל-RefDesk",
     "example1Topic": "טיפול ב-GH בילדים עם תסמונת דאון",
     "example1Rationale": "השוואת התערבות מול ביקורת באוכלוסייה מוגדרת — המבנה הקלאסי של PICO.",
     "example2Topic": "תאי גזע לדליפת שתן במאמץ",
@@ -122,12 +96,12 @@
   "publications": {
     "eyebrow": "פרק IV",
     "heading": "פרסומים מדעיים",
-    "subtitle": "4 מאמרים עמיתים שפורסמו ב-PubMed כתורם מתודולוגי",
+    "subtitle": "4 סקירות שיטתיות שעברו ביקורת עמיתים ונמצאות ב-PubMed, שבהן הייתי שותף מתודולוגי",
     "pub1Title": "GH treatment in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub2Title": "GHRH-GH-IGF1 axis in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub3Title": "The association between overactive bladder and fibromyalgia: a systematic review and meta-analysis",
     "pub4Title": "A systematic review of stem cell therapy treatment for women suffering from stress urinary incontinence",
-    "viewOnPubMed": "צפה ב-PubMed"
+    "viewOnPubMed": "ב-PubMed"
   },
   "contact": {
     "eyebrow": "פרק V",
@@ -152,7 +126,8 @@
     "emailLabel": "דוא\"ל",
     "phoneLabel": "טלפון",
     "locationLabel": "מיקום",
-    "location": "ישראל"
+    "location": "ישראל",
+    "formUnavailable": "הדרך הכי מהירה להגיע אליי היא במייל, בטלפון או בוואטסאפ. אשמח לשמוע על המחקר שלכם."
   },
   "footer": {
     "rights": "כל הזכויות שמורות",

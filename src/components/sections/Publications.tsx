@@ -77,7 +77,7 @@ export default function Publications() {
                     {/* Action row */}
                     <div className="mt-3 flex items-center gap-5 text-sm">
                       <a
-                        href={`https://doi.org/${pub.doi}`}
+                        href={`https://pubmed.ncbi.nlm.nih.gov/${pub.pmid}/`}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${t("viewOnPubMed")} (${tA11y("openInNewTab")})`}
@@ -86,9 +86,16 @@ export default function Publications() {
                         {t("viewOnPubMed")}
                         <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                       </a>
-                      <span className="text-xs text-text-subtle font-mono">
+                      <a
+                        href={`https://doi.org/${pub.doi}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`DOI ${pub.doi} (${tA11y("openInNewTab")})`}
+                        dir="ltr"
+                        className="rounded text-xs font-mono text-text-subtle hover:text-primary-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 dark:hover:text-primary-400 transition-colors"
+                      >
                         DOI: {pub.doi}
-                      </span>
+                      </a>
                     </div>
                   </article>
                 </li>

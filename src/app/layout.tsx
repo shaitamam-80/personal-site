@@ -5,6 +5,7 @@ import { Frank_Ruhl_Libre, Atkinson_Hyperlegible, Heebo } from "next/font/google
 import { isRTL, type Locale } from "@/i18n/request";
 import Script from "next/script";
 import "./globals.css";
+import { SITE_URL } from "@/lib/constants";
 
 const frankRuhl = Frank_Ruhl_Libre({
   subsets: ["hebrew", "latin"],
@@ -31,12 +32,15 @@ const heebo = Heebo({
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("metadata");
   return {
+    metadataBase: new URL(SITE_URL),
     title: t("title"),
     description: t("description"),
+    alternates: { canonical: "/" },
     openGraph: {
       title: t("title"),
       description: t("description"),
       type: "website",
+      url: "/",
     },
   };
 }
