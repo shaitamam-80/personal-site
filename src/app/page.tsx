@@ -7,6 +7,7 @@ import Tools from "@/components/sections/Tools";
 import Publications from "@/components/sections/Publications";
 import Contact from "@/components/sections/Contact";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
+import { isContactDeliveryConfigured } from "@/lib/contactDelivery";
 
 export default function Home() {
   return (
@@ -18,7 +19,7 @@ export default function Home() {
         <Services />
         <Tools />
         <Publications />
-        <Contact />
+        <Contact formEnabled={isContactDeliveryConfigured()} />
       </main>
       <Footer />
       <WhatsAppButton />

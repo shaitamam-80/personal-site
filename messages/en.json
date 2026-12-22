@@ -25,7 +25,7 @@
     "cta": "Start a conversation",
     "credentialsLabel": "Credentials",
     "credential1": "10+ years in academic medical libraries & HealthTech",
-    "credential2": "4 peer-reviewed PubMed publications",
+    "credential2": "4 peer-reviewed systematic reviews indexed in PubMed",
     "credential3": "Clinical background as a paramedic",
     "established": "Practice est. 2014 · Israel"
   },
@@ -53,7 +53,7 @@
     },
     "researchConsultation": {
       "title": "Research Consultation",
-      "description": "Supporting evidence-based clinical and professional decision-making, research strategy, and evidence appraisal."
+      "description": "Finding and appraising evidence for research questions and decision-makers, and planning research strategy."
     },
     "training": {
       "title": "Training & Workshops",
@@ -75,43 +75,17 @@
     "subtitle": "RefDesk — an AI platform for systematic reviews, from rough idea to publishable research question",
     "productName": "RefDesk",
     "tagline": "Turn a rough idea into a publishable research question",
-    "description": "An end-to-end system guiding researchers, students, and institutions through every stage of the systematic review — from research question formulation to journal selection.",
+    "description": "RefDesk helps researchers move from a rough idea to a structured research question and search strategy, matching each question to the right research framework instead of assuming everything is PICO.",
     "betaBadge": "Beta — invitation only",
-    "stagesHeading": "System Stages",
-    "stages": {
-      "question": {
-        "name": "Research Question",
-        "description": "AI-guided formulation across 12 evidence frameworks (PICO, SPIDER, CoCoPop, and more) — the system selects the right framework automatically."
-      },
-      "scoping": {
-        "name": "Scoping Search",
-        "description": "Landscape analysis via OpenAlex — article volume, leading journals, and research feasibility before committing to a full review."
-      },
-      "strategy": {
-        "name": "Search Strategy",
-        "description": "Database-specific queries for PubMed, Scopus, CINAHL, and Embase with verified MeSH and Emtree terms — no AI-generated guesses."
-      },
-      "screening": {
-        "name": "Literature Screening",
-        "description": "AI-assisted title/abstract and full-text screening with PRISMA flow tracking and inclusion/exclusion criteria management."
-      },
-      "journal": {
-        "name": "Journal Selection",
-        "description": "Rank target journals by scope match, impact factor, and open access policy based on your specific research question."
-      }
-    },
-    "frameworksHeading": "Supported Research Frameworks",
-    "freeTier": "Free",
-    "proTier": "Pro",
-    "cta": "Visit RefDesk"
+    "cta": "Learn about RefDesk"
   },
   "picoDemo": {
-    "heading": "Try it: research-question framework picker",
-    "subtitle": "Pick a topic — RefDesk classifies it into the right framework in real time.",
+    "heading": "Example: how RefDesk breaks down a question",
+    "subtitle": "Pick a topic from a published review to see which framework fits and why.",
     "pickLabel": "Sample topics from real systematic reviews",
     "emptyState": "← Pick a topic to see how RefDesk decomposes it.",
-    "disclaimer": "Demo output. Live RefDesk handles 12 frameworks.",
-    "ctaInRefDesk": "Run this in RefDesk",
+    "disclaimer": "Prepared example. In RefDesk, the system analyses your own question.",
+    "ctaInRefDesk": "Go to RefDesk",
     "example1Topic": "GH treatment in pediatric Down syndrome",
     "example1Rationale": "Comparing an intervention against a control in a defined population — the canonical PICO setup.",
     "example2Topic": "Stem cell therapy for stress incontinence",
@@ -122,12 +96,12 @@
   "publications": {
     "eyebrow": "Section IV",
     "heading": "Publications",
-    "subtitle": "4 peer-reviewed articles published on PubMed as methodological contributor",
+    "subtitle": "4 peer-reviewed systematic reviews indexed in PubMed, as methodological contributor",
     "pub1Title": "GH treatment in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub2Title": "GHRH-GH-IGF1 axis in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub3Title": "The association between overactive bladder and fibromyalgia: a systematic review and meta-analysis",
     "pub4Title": "A systematic review of stem cell therapy treatment for women suffering from stress urinary incontinence",
-    "viewOnPubMed": "View on PubMed"
+    "viewOnPubMed": "PubMed"
   },
   "contact": {
     "eyebrow": "Section V",
@@ -152,7 +126,8 @@
     "emailLabel": "Email",
     "phoneLabel": "Phone",
     "locationLabel": "Location",
-    "location": "Israel"
+    "location": "Israel",
+    "formUnavailable": "The fastest way to reach me is by email, phone or WhatsApp. I'd be glad to hear about your research."
   },
   "footer": {
     "rights": "All rights reserved",

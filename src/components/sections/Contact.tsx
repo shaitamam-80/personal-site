@@ -28,7 +28,7 @@ function fieldClasses(hasError: boolean) {
   ].join(" ");
 }
 
-export default function Contact() {
+export default function Contact({ formEnabled }: { formEnabled: boolean }) {
   const t = useTranslations("contact");
   const tA11y = useTranslations("a11y");
   const [status, setStatus] = useState<SubmitStatus>({ kind: "idle" });
@@ -100,6 +100,11 @@ export default function Contact() {
         <div className="max-w-4xl mx-auto grid gap-10 lg:grid-cols-5">
           {/* Contact form */}
           <ScrollReveal delay={0.1} className="lg:col-span-3">
+            {!formEnabled ? (
+              <div className="rounded-2xl border border-gray-200 bg-white p-6 text-base leading-relaxed text-gray-700 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-300">
+                {t("formUnavailable")}
+              </div>
+            ) : (
             <form
               onSubmit={handleSubmit(onSubmit, onInvalid)}
               noValidate
@@ -253,6 +258,7 @@ export default function Contact() {
                 )}
               </div>
             </form>
+            )}
           </ScrollReveal>
 
           {/* Contact info */}

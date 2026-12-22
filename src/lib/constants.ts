@@ -1,3 +1,5 @@
+export const SITE_URL = "https://www.shaitamam.com";
+
 export const SITE_CONFIG = {
   name: { he: "שי תמם", en: "Shai Tamam" },
   email: "shaitamam@gmail.com",
@@ -16,27 +18,6 @@ export const NAV_ITEMS = [
 
 export const REFDESK = {
   url: "https://refdesk.shaitamam.com/",
-  stages: [
-    { key: "question", tier: "free" },
-    { key: "scoping", tier: "free" },
-    { key: "strategy", tier: "pro" },
-    { key: "screening", tier: "pro" },
-    { key: "journal", tier: "pro" },
-  ],
-  frameworks: [
-    "PICO",
-    "SPIDER",
-    "CoCoPop",
-    "PCC",
-    "PFO",
-    "PIRD",
-    "PEO",
-    "PICo",
-    "BeHEMoTh",
-    "CMO",
-    "ECLIPSE",
-    "PerSPEcTiF",
-  ],
 } as const;
 
 export type ServiceKey =
@@ -92,7 +73,7 @@ export const PUBLICATIONS: readonly Publication[] = [
     volume: "14",
     pages: "1135768",
     doi: "10.3389/fendo.2023.1135768",
-    pmid: "37334282",
+    pmid: "37152958",
   },
   {
     authors: [
@@ -110,7 +91,7 @@ export const PUBLICATIONS: readonly Publication[] = [
     volume: "11",
     pages: "1132296",
     doi: "10.3389/fped.2023.1132296",
-    pmid: "37334225",
+    pmid: "36911030",
   },
   {
     authors: [
@@ -124,7 +105,7 @@ export const PUBLICATIONS: readonly Publication[] = [
     volume: "159(3)",
     pages: "630-641",
     doi: "10.1002/ijgo.14290",
-    pmid: "35580907",
+    pmid: "35641437",
   },
   {
     authors: [
@@ -139,6 +120,6 @@ export const PUBLICATIONS: readonly Publication[] = [
     volume: "157(1)",
     pages: "19-30",
     doi: "10.1002/ijgo.13769",
-    pmid: "34309858",
+    pmid: "34048059",
   },
 ] as const;
