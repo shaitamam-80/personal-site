@@ -15,7 +15,6 @@ export default function Tools() {
       <Container>
         <ScrollReveal>
           <SectionHeading
-            eyebrow={t("eyebrow")}
             title={t("heading")}
             subtitle={t("subtitle")}
             fleuron

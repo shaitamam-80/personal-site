@@ -19,7 +19,7 @@
 :root {
   --color-text-primary: #1A2C3D;
   --color-text-muted: #4D6478;
-  --color-text-subtle: #7A8B9A;
+  --color-text-subtle: #5E6E7C;
   --color-surface: #FBF8F3;
   --color-surface-raised: #F4EFE5;
   --color-surface-elevated: #FDFBF7;
@@ -30,7 +30,7 @@
 html.dark {
   --color-text-primary: #FBF8F3;
   --color-text-muted: #B8C2CC;
-  --color-text-subtle: #8A95A0;
+  --color-text-subtle: #9CA7B1;
   --color-surface: #1A2C3D;
   --color-surface-raised: #243648;
   --color-surface-elevated: #2C4256;

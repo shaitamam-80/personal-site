@@ -6,11 +6,12 @@ export const SITE_CONFIG = {
   phone: "+972-52-7357359",
   linkedin: "https://www.linkedin.com/in/shaitamam",
   location: { he: "ישראל", en: "Israel" },
+  whatsapp: "https://wa.me/972527357359",
 } as const;
 
 export const NAV_ITEMS = [
   "about",
-  "services",
+  "expertise",
   "tools",
   "publications",
   "contact",
@@ -20,24 +21,17 @@ export const REFDESK = {
   url: "https://refdesk.shaitamam.com/",
 } as const;
 
-export type ServiceKey =
-  | "systematicReviews"
-  | "researchConsultation"
-  | "training"
-  | "scientificWriting"
-  | "aiIntegration";
+export type ExpertiseKey =
+  | "searchStrategy"
+  | "reviewMethods"
+  | "teaching"
+  | "aiResearch";
 
-export interface ServiceMeta {
-  key: ServiceKey;
-  primary?: boolean;
-}
-
-export const SERVICES: readonly ServiceMeta[] = [
-  { key: "systematicReviews", primary: true },
-  { key: "researchConsultation" },
-  { key: "training" },
-  { key: "scientificWriting" },
-  { key: "aiIntegration" },
+export const EXPERTISE: readonly ExpertiseKey[] = [
+  "searchStrategy",
+  "reviewMethods",
+  "teaching",
+  "aiResearch",
 ] as const;
 
 export interface AuthorEntry {
