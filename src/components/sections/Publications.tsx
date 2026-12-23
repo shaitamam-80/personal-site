@@ -17,7 +17,6 @@ export default function Publications() {
       <Container>
         <ScrollReveal>
           <SectionHeading
-            eyebrow={t("eyebrow")}
             title={t("heading")}
             subtitle={t("subtitle")}
             fleuron

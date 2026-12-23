@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { Frank_Ruhl_Libre, Atkinson_Hyperlegible, Heebo } from "next/font/google";
-import { isRTL, type Locale } from "@/i18n/request";
+import { isRTL, type Locale } from "@/i18n/config";
+import { alternatesFor } from "@/lib/seo";
 import Script from "next/script";
 import "./globals.css";
 import { SITE_URL } from "@/lib/constants";
@@ -31,16 +32,18 @@ const heebo = Heebo({
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("metadata");
+  const locale = (await getLocale()) as Locale;
   return {
     metadataBase: new URL(SITE_URL),
     title: t("title"),
     description: t("description"),
-    alternates: { canonical: "/" },
+    alternates: alternatesFor(locale, "/"),
     openGraph: {
       title: t("title"),
       description: t("description"),
-      type: "website",
-      url: "/",
+      type: "profile",
+      url: locale === "en" ? "/en" : "/",
+      locale: locale === "en" ? "en_US" : "he_IL",
     },
   };
 }
@@ -58,10 +61,10 @@ export default async function RootLayout({
   const tA11y = await getTranslations("a11y");
   const direction = isRTL(locale) ? "rtl" : "ltr";
   const fontVariables = `${frankRuhl.variable} ${atkinson.variable} ${heebo.variable}`;
-  // Hebrew: body falls back to Heebo for Hebrew glyphs (Atkinson supports Latin only).
+  // Hebrew: Heebo for the whole body, so Latin text and digits match the Hebrew around them.
   const bodyStack =
     locale === "he"
-      ? "var(--font-atkinson), var(--font-heebo), system-ui, sans-serif"
+      ? "var(--font-heebo), system-ui, sans-serif"
       : "var(--font-atkinson), system-ui, sans-serif";
 
   return (

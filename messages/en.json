@@ -1,76 +1,96 @@
 {
   "metadata": {
-    "title": "Shai Tamam | Medical Information & Research Consultant",
-    "description": "Medical information consulting, systematic reviews, knowledge management, and AI integration for research — over 10 years of experience"
+    "title": "Shai Tamam | Senior Medical Information Specialist, Systematic Reviews & Knowledge Management",
+    "description": "Shai Tamam, senior information specialist with 10+ years in academic libraries and HealthTech: systematic searching, systematic reviews, knowledge management and AI in research. Developer of RefDesk."
   },
   "a11y": {
     "skipToContent": "Skip to main content",
     "openInNewTab": "opens in a new tab",
     "scrollToAbout": "Scroll to About section",
     "monogramAlt": "ST — Shai Tamam monogram",
-    "pullQuoteAlt": "Pull quote from the practice statement"
+    "home": "Shai Tamam, back to top",
+    "mainNav": "Main navigation"
   },
   "nav": {
     "about": "About",
-    "services": "Services",
-    "tools": "Tools",
+    "expertise": "Expertise",
+    "tools": "RefDesk",
     "publications": "Publications",
     "contact": "Contact"
   },
   "hero": {
-    "eyebrow": "Medical Information Practice",
+    "eyebrow": "Medical information · Systematic reviews",
     "name": "Shai Tamam",
-    "title": "Medical Information & Research Consultant",
-    "tagline": "Helping researchers, graduate students, and organizations navigate the world of medical information — from systematic reviews to AI-powered research workflows",
-    "cta": "Start a conversation",
-    "credentialsLabel": "Credentials",
-    "credential1": "10+ years in academic medical libraries & HealthTech",
-    "credential2": "4 peer-reviewed systematic reviews indexed in PubMed",
-    "credential3": "Clinical background as a paramedic",
-    "established": "Practice est. 2014 · Israel"
+    "title": "Senior Medical Information Specialist",
+    "tagline": "Systematic literature searching, systematic reviews, knowledge management and training. Today I am building RefDesk, a tool that takes researchers from a rough idea to a research question and a search strategy.",
+    "cta": "Get in touch",
+    "credentialsLabel": "Background",
+    "credential1": "10+ years in academic libraries and HealthTech",
+    "credential2": "4 peer-reviewed systematic reviews, indexed in PubMed",
+    "credential3": "Certified paramedic"
   },
   "about": {
-    "eyebrow": "Section I",
-    "heading": "About the Practice",
-    "paragraph1": "I help researchers, students, and health organizations find the right evidence and put it to work — from systematic reviews to integrating AI tools into research workflows.",
-    "paragraph2": "With over a decade of experience in academic medical libraries and the HealthTech industry, and a clinical background as a paramedic, I bring a unique perspective that combines clinical understanding with medical information expertise.",
-    "paragraph3": "4 peer-reviewed articles on PubMed as a methodological contributor, AI-powered literature screening systems, and hundreds of hours of training delivered — my experience is your advantage.",
-    "stat1Label": "Years Experience",
-    "stat1Value": "10+",
-    "stat2Label": "Published Research",
-    "stat2Value": "4",
-    "stat3Label": "Institutions Served",
-    "stat3Value": "5+",
-    "monogramTagline": "Methodological contributor on 4 PubMed papers"
-  },
-  "services": {
-    "eyebrow": "Section II",
-    "heading": "Services",
-    "subtitle": "Professional consulting and support for researchers, students, and organizations",
-    "systematicReviews": {
-      "title": "Systematic & Literature Reviews",
-      "description": "Comprehensive evidence synthesis, systematic search strategies, PRISMA-compliant reviews, and scoping reviews."
-    },
-    "researchConsultation": {
-      "title": "Research Consultation",
-      "description": "Finding and appraising evidence for research questions and decision-makers, and planning research strategy."
-    },
-    "training": {
-      "title": "Training & Workshops",
-      "description": "Training researchers and students in medical database searching (PubMed, Cochrane, Embase) and using AI tools for research."
-    },
-    "scientificWriting": {
-      "title": "Scientific Writing Support",
-      "description": "Assistance with writing the methods section in medical research, including search strategy description, inclusion/exclusion criteria, and review process."
-    },
-    "aiIntegration": {
-      "title": "AI Integration for Research",
-      "description": "Consulting for organizations and researchers on integrating AI tools into research workflows — from literature search to data analysis."
-    },
-    "contactCta": "Get in touch"
+    "heading": "About",
+    "paragraph1": "I am a senior information specialist with more than ten years in academic libraries and HealthTech. At Ben-Gurion University's medical library I set up the systematic review service and supported research teams on methodology. At Tel Aviv University I headed the training and consultation unit of the Library of Life Sciences and Medicine.",
+    "paragraph2": "At MDI Health Technologies I worked on knowledge management and AI, and built an AI-based workflow for literature screening. Today I am building RefDesk. I also have a clinical background as a certified paramedic, and I was a senior instructor at Magen David Adom, teaching a wide range of courses.",
+    "activityHeading": "Professional activity",
+    "activity": [
+      "Developed a digital course for the Israel Medical Association for residents in the basic sciences",
+      "Lecture on systematic reviews at a national seminar, University of Haifa"
+    ],
+    "experienceHeading": "Experience",
+    "experience": [
+      {
+        "title": "Medical Information Analyst",
+        "place": "MDI Health Technologies",
+        "years": "2022–2025"
+      },
+      {
+        "title": "Head of Training and Consultation",
+        "place": "Tel Aviv University, Library of Life Sciences and Medicine",
+        "years": "2020–2022"
+      },
+      {
+        "title": "Medical Information Specialist and Systematic Review Lead",
+        "place": "Ben-Gurion University, Medical Library",
+        "years": "2015–2020"
+      },
+      {
+        "title": "Paramedic Team Lead",
+        "place": "Advanced Emergency Solutions",
+        "years": "2012–2015"
+      },
+      {
+        "title": "Senior Instructor",
+        "place": "Magen David Adom, a wide range of courses",
+        "years": ""
+      }
+    ],
+    "educationHeading": "Education",
+    "education": [
+      {
+        "title": "MHA, Health Systems Management and Policy",
+        "place": "Ben-Gurion University",
+        "years": "2024"
+      },
+      {
+        "title": "MA, Knowledge Management and Organizational Information",
+        "place": "Bar-Ilan University",
+        "years": "2016"
+      },
+      {
+        "title": "BA, Information Studies",
+        "place": "Western Galilee College",
+        "years": "2012"
+      },
+      {
+        "title": "Paramedic certificate (active licence)",
+        "place": "Magen David Adom",
+        "years": "2010"
+      }
+    ]
   },
   "tools": {
-    "eyebrow": "Section III",
     "heading": "The System I Built",
     "subtitle": "RefDesk — an AI platform for systematic reviews, from rough idea to publishable research question",
     "productName": "RefDesk",
@@ -94,9 +114,8 @@
     "example3Rationale": "No intervention here — we're studying an exposure–outcome association, so PEO is the right frame, not PICO."
   },
   "publications": {
-    "eyebrow": "Section IV",
     "heading": "Publications",
-    "subtitle": "4 peer-reviewed systematic reviews indexed in PubMed, as methodological contributor",
+    "subtitle": "4 peer-reviewed systematic reviews in which I took part as the methodology expert",
     "pub1Title": "GH treatment in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub2Title": "GHRH-GH-IGF1 axis in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub3Title": "The association between overactive bladder and fibromyalgia: a systematic review and meta-analysis",
@@ -104,33 +123,62 @@
     "viewOnPubMed": "PubMed"
   },
   "contact": {
-    "eyebrow": "Section V",
-    "heading": "Correspondence",
-    "subtitle": "Feel free to reach out for a free initial consultation",
-    "nameField": "Full Name",
-    "emailField": "Email",
-    "subjectField": "Subject",
-    "messageField": "Message",
-    "send": "Send Message",
-    "sending": "Sending...",
-    "success": "Message sent successfully! I'll get back to you soon.",
-    "successDetail": "Your message has been received. I typically respond within 1–2 business days.",
-    "error": "An error occurred. Please try again or contact me directly via email.",
-    "errors": {
-      "nameRequired": "Please enter your full name (at least 2 characters).",
-      "emailInvalid": "Please enter a valid email address.",
-      "messageTooShort": "Please write a message of at least 10 characters.",
-      "submitFailed": "Could not send your message. Please check your connection and try again, or contact me directly via email."
-    },
-    "directContact": "Or reach out directly",
+    "heading": "Contact",
+    "subtitle": "You can reach me by email, phone, WhatsApp or LinkedIn.",
     "emailLabel": "Email",
-    "phoneLabel": "Phone",
-    "locationLabel": "Location",
-    "location": "Israel",
-    "formUnavailable": "The fastest way to reach me is by email, phone or WhatsApp. I'd be glad to hear about your research."
+    "phoneLabel": "Phone"
   },
   "footer": {
+    "name": "Shai Tamam",
     "rights": "All rights reserved",
-    "builtWith": "Built with"
+    "legalNav": "About this site",
+    "accessibility": "Accessibility",
+    "privacy": "Privacy"
+  },
+  "expertise": {
+    "heading": "Areas of expertise",
+    "subtitle": "What I work on, from the library to building tools",
+    "searchStrategy": {
+      "title": "Systematic literature searching",
+      "description": "Documented, reproducible search strategies in databases such as PubMed, Embase, Scopus, PsycINFO and the Cochrane Library."
+    },
+    "reviewMethods": {
+      "title": "Systematic review methodology",
+      "description": "Framing the research question and choosing the right framework, systematic and scoping reviews, and PRISMA reporting."
+    },
+    "teaching": {
+      "title": "Training and learning design",
+      "description": "Training students and faculty in medical information searching, and building courses and e-learning in Moodle and Articulate Storyline."
+    },
+    "aiResearch": {
+      "title": "Knowledge management and AI in research",
+      "description": "Knowledge bases and AI-based workflows for literature screening and information extraction, and building RefDesk."
+    }
+  },
+  "legal": {
+    "updated": "Updated: December 2026",
+    "backHome": "Back to the home page",
+    "accessibility": {
+      "title": "Accessibility statement",
+      "body": [
+        "This site was built with the aim of meeting WCAG 2.1 level AA.",
+        "What the site does: full keyboard navigation and a skip-to-content link, a clear heading structure, labels for links and icons, checked text colour contrast, right-to-left Hebrew and English, dark mode, and respect for the device's \"reduce motion\" setting.",
+        "The site has not been audited by an outside party, and some parts may not be fully accessible.",
+        "If you run into an accessibility problem, please write to me and I will fix it:"
+      ]
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": [
+        "This site does not collect personal information. It has no forms, sign-up, analytics or advertising.",
+        "Your light or dark mode preference is stored only in your own browser.",
+        "The site is hosted on Vercel, which may log technical data such as IP addresses for security and operations.",
+        "If you contact me by email, phone or WhatsApp, I use your details only to reply. For privacy questions:"
+      ]
+    },
+    "notFound": {
+      "title": "Page not found",
+      "body": "The link may be wrong, or the page may have moved."
+    }
   }
 }

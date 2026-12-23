@@ -30,7 +30,7 @@ export default function Hero() {
 
       <Container className="py-20 lg:py-24">
         <motion.div
-          initial="hidden"
+          initial={false}
           animate="show"
           variants={containerVariants}
           className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center"
@@ -95,11 +95,6 @@ export default function Hero() {
                 </ul>
               </div>
 
-              <div className="editorial-rule" />
-
-              <div className="text-xs uppercase tracking-widest text-text-subtle">
-                {t("established")}
-              </div>
             </div>
           </motion.aside>
         </motion.div>
@@ -108,9 +103,6 @@ export default function Hero() {
         <motion.a
           href="#about"
           aria-label={tA11y("scrollToAbout")}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.2, duration: 0.5 }}
           className="absolute bottom-8 left-1/2 -translate-x-1/2 rounded-full p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500"
         >
           <motion.span
