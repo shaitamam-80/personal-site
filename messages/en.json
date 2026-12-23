@@ -22,7 +22,7 @@
     "eyebrow": "Medical information · Systematic reviews",
     "name": "Shai Tamam",
     "title": "Senior Medical Information Specialist",
-    "tagline": "Systematic literature searching, systematic reviews, knowledge management and training. Today I am building RefDesk, a tool that takes researchers from a rough idea to a research question and a search strategy.",
+    "tagline": "Systematic searching of the medical literature and systematic reviews, with AI built into the process. Alongside my work I am building RefDesk, a tool that takes researchers from a rough idea to a research question and a search strategy.",
     "cta": "Get in touch",
     "credentialsLabel": "Background",
     "credential1": "10+ years in academic libraries and HealthTech",
@@ -32,7 +32,7 @@
   "about": {
     "heading": "About",
     "paragraph1": "I am a senior information specialist with more than ten years in academic libraries and HealthTech. At Ben-Gurion University's medical library I set up the systematic review service and supported research teams on methodology. At Tel Aviv University I headed the training and consultation unit of the Library of Life Sciences and Medicine.",
-    "paragraph2": "At MDI Health Technologies I worked on knowledge management and AI, and built an AI-based workflow for literature screening. Today I am building RefDesk. I also have a clinical background as a certified paramedic, and I was a senior instructor at Magen David Adom, teaching a wide range of courses.",
+    "paragraph2": "At MDI Health Technologies I worked on knowledge management and AI, and built an AI-based workflow for literature screening. Today I am Knowledge Management & Information Systems Manager at Hava Zingboim, and alongside that I am building RefDesk. I also have a clinical background as a certified paramedic, and I was a senior instructor at Magen David Adom, teaching a wide range of courses.",
     "activityHeading": "Professional activity",
     "activity": [
       "Developed a digital course for the Israel Medical Association for residents in the basic sciences",
@@ -40,6 +40,11 @@
     ],
     "experienceHeading": "Experience",
     "experience": [
+      {
+        "title": "Knowledge Management & Information Systems Manager",
+        "place": "Hava Zingboim",
+        "years": "2026–present"
+      },
       {
         "title": "Medical Information Analyst",
         "place": "MDI Health Technologies",
@@ -138,21 +143,13 @@
   "expertise": {
     "heading": "Areas of expertise",
     "subtitle": "What I work on, from the library to building tools",
-    "searchStrategy": {
-      "title": "Systematic literature searching",
-      "description": "Documented, reproducible search strategies in databases such as PubMed, Embase, Scopus, PsycINFO and the Cochrane Library."
+    "systematicReviews": {
+      "title": "Systematic searching and systematic reviews",
+      "description": "Framing the research question and choosing the right framework, documented and reproducible search strategies in databases such as PubMed, Embase, Scopus, PsycINFO and the Cochrane Library, systematic and scoping reviews, and PRISMA reporting."
     },
-    "reviewMethods": {
-      "title": "Systematic review methodology",
-      "description": "Framing the research question and choosing the right framework, systematic and scoping reviews, and PRISMA reporting."
-    },
-    "teaching": {
-      "title": "Training and learning design",
-      "description": "Training students and faculty in medical information searching, and building courses and e-learning in Moodle and Articulate Storyline."
-    },
-    "aiResearch": {
-      "title": "Knowledge management and AI in research",
-      "description": "Knowledge bases and AI-based workflows for literature screening and information extraction, and building RefDesk."
+    "aiReviews": {
+      "title": "AI in literature reviews",
+      "description": "AI-based workflows for literature screening and data extraction, and building RefDesk."
     }
   },
   "legal": {
