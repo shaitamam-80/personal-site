@@ -22,7 +22,7 @@
     "eyebrow": "Medical information · Systematic reviews",
     "name": "Shai Tamam",
     "title": "Senior Medical Information Specialist",
-    "tagline": "Systematic literature searching, systematic reviews, knowledge management and training. Today I am building RefDesk, a tool that takes researchers from a rough idea to a research question and a search strategy.",
+    "tagline": "Systematic literature searching, systematic reviews, knowledge management and training. Alongside my work I am building RefDesk, a tool that takes researchers from a rough idea to a research question and a search strategy.",
     "cta": "Get in touch",
     "credentialsLabel": "Background",
     "credential1": "10+ years in academic libraries and HealthTech",
@@ -32,7 +32,7 @@
   "about": {
     "heading": "About",
     "paragraph1": "I am a senior information specialist with more than ten years in academic libraries and HealthTech. At Ben-Gurion University's medical library I set up the systematic review service and supported research teams on methodology. At Tel Aviv University I headed the training and consultation unit of the Library of Life Sciences and Medicine.",
-    "paragraph2": "At MDI Health Technologies I worked on knowledge management and AI, and built an AI-based workflow for literature screening. Today I am building RefDesk. I also have a clinical background as a certified paramedic, and I was a senior instructor at Magen David Adom, teaching a wide range of courses.",
+    "paragraph2": "At MDI Health Technologies I worked on knowledge management and AI, and built an AI-based workflow for literature screening. Today I am Knowledge Management & Information Systems Manager at Hava Zingboim, and alongside that I am building RefDesk. I also have a clinical background as a certified paramedic, and I was a senior instructor at Magen David Adom, teaching a wide range of courses.",
     "activityHeading": "Professional activity",
     "activity": [
       "Developed a digital course for the Israel Medical Association for residents in the basic sciences",
@@ -40,6 +40,11 @@
     ],
     "experienceHeading": "Experience",
     "experience": [
+      {
+        "title": "Knowledge Management & Information Systems Manager",
+        "place": "Hava Zingboim",
+        "years": "2026–present"
+      },
       {
         "title": "Medical Information Analyst",
         "place": "MDI Health Technologies",
