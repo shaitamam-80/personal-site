@@ -166,7 +166,7 @@ function ActiveBreakdown({ example }: { example: Example }) {
 
       {/* CTA to RefDesk */}
       <div className="border-t border-border-rule p-4 flex items-center justify-between gap-3 bg-bone-50 dark:bg-ink-700/40">
-        <p className="text-xs text-text-subtle italic">{t("disclaimer")}</p>
+        <p className="text-xs text-text-subtle">{t("disclaimer")}</p>
         <a
           href={REFDESK.url}
           target="_blank"
@@ -247,7 +247,7 @@ export default function PicoDemo() {
             initial={shouldReduceMotion ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={shouldReduceMotion ? undefined : { opacity: 0 }}
-            className="rounded-xl border border-dashed border-border-rule p-6 text-center text-sm text-text-subtle italic"
+            className="rounded-xl border border-dashed border-border-rule p-6 text-center text-sm text-text-subtle"
           >
             {t("emptyState")}
           </motion.div>

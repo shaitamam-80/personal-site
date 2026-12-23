@@ -1,31 +1,17 @@
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
-import { Frank_Ruhl_Libre, Atkinson_Hyperlegible, Heebo } from "next/font/google";
+import { Heebo } from "next/font/google";
 import { isRTL, type Locale } from "@/i18n/config";
 import { alternatesFor } from "@/lib/seo";
 import Script from "next/script";
 import "./globals.css";
 import { SITE_URL } from "@/lib/constants";
 
-const frankRuhl = Frank_Ruhl_Libre({
-  subsets: ["hebrew", "latin"],
-  weight: ["500", "700"],
-  variable: "--font-frank",
-  display: "swap",
-});
-
-const atkinson = Atkinson_Hyperlegible({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-atkinson",
-  display: "swap",
-});
-
-// Hebrew body fallback (Atkinson lacks Hebrew glyphs)
+// One family for the whole site, Hebrew and English, headings and text.
 const heebo = Heebo({
   subsets: ["hebrew", "latin"],
-  weight: ["400", "500", "700"],
+  weight: ["400", "500", "700", "800"],
   variable: "--font-heebo",
   display: "swap",
 });
@@ -60,12 +46,8 @@ export default async function RootLayout({
   const messages = await getMessages();
   const tA11y = await getTranslations("a11y");
   const direction = isRTL(locale) ? "rtl" : "ltr";
-  const fontVariables = `${frankRuhl.variable} ${atkinson.variable} ${heebo.variable}`;
-  // Hebrew: Heebo for the whole body, so Latin text and digits match the Hebrew around them.
-  const bodyStack =
-    locale === "he"
-      ? "var(--font-heebo), system-ui, sans-serif"
-      : "var(--font-atkinson), system-ui, sans-serif";
+  const fontVariables = heebo.variable;
+  const fontStack = "var(--font-heebo), system-ui, sans-serif";
 
   return (
     <html lang={locale} dir={direction} className={fontVariables} suppressHydrationWarning>
@@ -73,7 +55,7 @@ export default async function RootLayout({
         <Script id="dark-mode" strategy="beforeInteractive">
           {DARK_MODE_SCRIPT}
         </Script>
-        <style>{`:root{--font-display:var(--font-frank);--font-body:${bodyStack}}`}</style>
+        <style>{`:root{--font-display:${fontStack};--font-body:${fontStack}}`}</style>
       </head>
       <body className="antialiased">
         <NextIntlClientProvider messages={messages} locale={locale}>

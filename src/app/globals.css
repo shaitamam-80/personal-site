@@ -161,9 +161,16 @@ body {
   font-family: var(--font-body);
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--color-primary-600);
+}
+
+/* Hebrew has no capitals and reads badly with spaced letters */
+:lang(he) .eyebrow,
+:lang(he) .tracking-wider,
+:lang(he) .tracking-widest {
+  letter-spacing: 0;
 }
 
 .dropcap::first-letter {
