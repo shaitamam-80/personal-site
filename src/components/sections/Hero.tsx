@@ -50,7 +50,7 @@ export default function Hero() {
             </motion.h1>
 
             <motion.div variants={itemVariants} className="max-w-xl">
-              <p className="font-heading text-xl sm:text-2xl italic text-primary-600 dark:text-primary-400 mb-6 leading-snug">
+              <p className="font-heading text-xl sm:text-2xl font-medium text-primary-600 dark:text-primary-400 mb-6 leading-snug">
                 {t("title")}
               </p>
               <div aria-hidden="true" className="editorial-rule mb-6" />
