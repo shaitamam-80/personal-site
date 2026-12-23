@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { Search, ListChecks, Presentation, Sparkles } from "lucide-react";
+import { Search, Sparkles } from "lucide-react";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Card from "@/components/ui/Card";
@@ -7,10 +7,8 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 import { EXPERTISE, type ExpertiseKey } from "@/lib/constants";
 
 const EXPERTISE_ICONS: Record<ExpertiseKey, typeof Search> = {
-  searchStrategy: Search,
-  reviewMethods: ListChecks,
-  teaching: Presentation,
-  aiResearch: Sparkles,
+  systematicReviews: Search,
+  aiReviews: Sparkles,
 };
 
 export default function Expertise() {

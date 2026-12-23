@@ -21,17 +21,11 @@ export const REFDESK = {
   url: "https://refdesk.shaitamam.com/",
 } as const;
 
-export type ExpertiseKey =
-  | "searchStrategy"
-  | "reviewMethods"
-  | "teaching"
-  | "aiResearch";
+export type ExpertiseKey = "systematicReviews" | "aiReviews";
 
 export const EXPERTISE: readonly ExpertiseKey[] = [
-  "searchStrategy",
-  "reviewMethods",
-  "teaching",
-  "aiResearch",
+  "systematicReviews",
+  "aiReviews",
 ] as const;
 
 export interface AuthorEntry {
