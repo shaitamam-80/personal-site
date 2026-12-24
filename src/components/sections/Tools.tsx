@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { ExternalLink, Sparkles } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 import ScrollReveal from "@/components/ui/ScrollReveal";
@@ -17,33 +17,18 @@ export default function Tools() {
           <SectionHeading
             title={t("heading")}
             subtitle={t("subtitle")}
-            fleuron
           />
         </ScrollReveal>
 
         <ScrollReveal delay={0.1}>
-          <div className="relative mx-auto max-w-5xl overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-lg dark:border-gray-700 dark:bg-gray-800">
-            <div
-              aria-hidden="true"
-              className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-primary-500 via-primary-600 to-primary-400"
-            />
+          <div className="mx-auto max-w-4xl">
 
-            <div className="p-8 sm:p-10 lg:p-12">
-              <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-50 text-primary-600 dark:bg-primary-900/30 dark:text-primary-400">
-                    <Sparkles className="h-6 w-6" aria-hidden="true" />
-                  </div>
-                  <div>
-                    <div className="font-heading text-2xl font-bold text-gray-900 dark:text-white">
-                      {t("productName")}
-                    </div>
-                  </div>
-                </div>
-                <span className="inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-3 py-1 text-xs font-medium text-amber-800 dark:border-amber-700/60 dark:bg-amber-900/20 dark:text-amber-300">
-                  {t("betaBadge")}
-                </span>
-              </div>
+            <div>
+              <p className="text-base text-text-muted mb-3">
+                <span className="font-semibold text-text-primary">{t("productName")}</span>
+                {" · "}
+                {t("betaBadge")}
+              </p>
 
               <h3 className="font-heading text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-4">
                 {t("tagline")}
@@ -65,7 +50,7 @@ export default function Tools() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${t("cta")} (${tA11y("openInNewTab")})`}
-                  className="inline-flex items-center gap-2 rounded-xl bg-primary-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-all hover:bg-primary-700 hover:shadow-md hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-900"
+                  className="inline-flex items-center gap-2 rounded-xl bg-primary-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors duration-200 ease-out hover:bg-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-900"
                 >
                   {t("cta")}
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />

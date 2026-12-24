@@ -18,7 +18,7 @@ export default function Expertise() {
     <section id="expertise" className="py-20">
       <Container>
         <ScrollReveal>
-          <SectionHeading title={t("heading")} subtitle={t("subtitle")} fleuron />
+          <SectionHeading title={t("heading")} subtitle={t("subtitle")} />
         </ScrollReveal>
 
         <div className="grid gap-6 sm:grid-cols-2 max-w-4xl mx-auto">

@@ -19,7 +19,6 @@ export default function Publications() {
           <SectionHeading
             title={t("heading")}
             subtitle={t("subtitle")}
-            fleuron
           />
         </ScrollReveal>
 
@@ -28,13 +27,6 @@ export default function Publications() {
             {PUBLICATIONS.map((pub, i) => (
               <ScrollReveal key={pub.doi} delay={i * 0.08}>
                 <li className="flex gap-5 sm:gap-7">
-                  {/* Roman numeral catalog index — like a real journal TOC */}
-                  <div
-                    aria-hidden="true"
-                    className="shrink-0 font-heading text-xs uppercase tracking-widest text-primary-500 pt-2 w-10 text-end"
-                  >
-                    №&nbsp;{String(i + 1).padStart(2, "0")}
-                  </div>
 
                   {/* Citation body */}
                   <article className="flex-1 border-s border-border-rule ps-5 sm:ps-7">

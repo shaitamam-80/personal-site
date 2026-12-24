@@ -6,8 +6,7 @@
   "a11y": {
     "skipToContent": "Skip to main content",
     "openInNewTab": "opens in a new tab",
-    "scrollToAbout": "Scroll to About section",
-    "monogramAlt": "ST — Shai Tamam monogram",
+    "monogramAlt": "ST, Shai Tamam monogram",
     "home": "Shai Tamam, back to top",
     "mainNav": "Main navigation"
   },
@@ -19,12 +18,10 @@
     "contact": "Contact"
   },
   "hero": {
-    "eyebrow": "Medical information · Systematic reviews",
     "name": "Shai Tamam",
     "title": "Senior Medical Information Specialist",
     "tagline": "Systematic searching of the medical literature and systematic reviews, with AI built into the process. Alongside my work I am building RefDesk, a tool that takes researchers from a rough idea to a research question and a search strategy.",
     "cta": "Get in touch",
-    "credentialsLabel": "Background",
     "credential1": "10+ years in academic libraries and HealthTech",
     "credential2": "4 peer-reviewed systematic reviews, indexed in PubMed",
     "credential3": "Certified paramedic"
@@ -97,11 +94,11 @@
   },
   "tools": {
     "heading": "The System I Built",
-    "subtitle": "RefDesk — an AI platform for systematic reviews, from rough idea to publishable research question",
+    "subtitle": "RefDesk: an AI platform for systematic reviews, from rough idea to publishable research question",
     "productName": "RefDesk",
     "tagline": "Turn a rough idea into a publishable research question",
     "description": "RefDesk helps researchers move from a rough idea to a structured research question and search strategy, matching each question to the right research framework instead of assuming everything is PICO.",
-    "betaBadge": "Beta — invitation only",
+    "betaBadge": "Beta, invitation only",
     "cta": "Learn about RefDesk"
   },
   "picoDemo": {
@@ -112,11 +109,11 @@
     "disclaimer": "Prepared example. In RefDesk, the system analyses your own question.",
     "ctaInRefDesk": "Go to RefDesk",
     "example1Topic": "GH treatment in pediatric Down syndrome",
-    "example1Rationale": "Comparing an intervention against a control in a defined population — the canonical PICO setup.",
+    "example1Rationale": "Comparing an intervention against a control in a defined population: the canonical PICO setup.",
     "example2Topic": "Stem cell therapy for stress incontinence",
-    "example2Rationale": "Treatment vs. standard care in women with a defined condition — PICO again, with a quality-of-life outcome.",
+    "example2Rationale": "Treatment vs. standard care in women with a defined condition: PICO again, with a quality-of-life outcome.",
     "example3Topic": "Overactive bladder & fibromyalgia association",
-    "example3Rationale": "No intervention here — we're studying an exposure–outcome association, so PEO is the right frame, not PICO."
+    "example3Rationale": "No intervention here. We're studying an exposure–outcome association, so PEO is the right frame, not PICO."
   },
   "publications": {
     "heading": "Publications",

@@ -2,7 +2,6 @@
 
 import { useTranslations } from "next-intl";
 import { motion, type Variants } from "motion/react";
-import { ArrowDown } from "lucide-react";
 import Container from "@/components/ui/Container";
 
 const containerVariants: Variants = {
@@ -19,29 +18,23 @@ const itemVariants: Variants = {
 
 export default function Hero() {
   const t = useTranslations("hero");
-  const tA11y = useTranslations("a11y");
 
   return (
-    <section className="relative min-h-[92svh] flex items-center overflow-hidden bg-surface">
-      {/* Subtle background — paper texture rather than blob gradient */}
+    <section className="relative overflow-hidden bg-surface">
+      {/* Subtle background gradient */}
       <div aria-hidden="true" className="absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-gradient-to-b from-bone-50 via-bone-100 to-bone-200/40 dark:from-ink-700 dark:via-ink-700 dark:to-ink-900" />
       </div>
 
-      <Container className="py-20 lg:py-24">
+      <Container className="py-20 lg:py-28">
         <motion.div
           initial={false}
           animate="show"
           variants={containerVariants}
           className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center"
         >
-          {/* Left column — name + tagline */}
+          {/* Left column: name and tagline */}
           <div className="lg:col-span-7">
-            <motion.div variants={itemVariants} className="flex items-center gap-4 mb-6">
-              <span className="eyebrow">{t("eyebrow")}</span>
-              <span aria-hidden="true" className="h-px w-12 bg-primary-500/60" />
-            </motion.div>
-
             <motion.h1
               variants={itemVariants}
               className="font-heading text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tight text-ink-700 dark:text-bone-50 leading-[0.95] mb-8"
@@ -71,49 +64,19 @@ export default function Hero() {
             </motion.div>
           </div>
 
-          {/* Right column — credentials sidebar (editorial frontispiece) */}
+          {/* Right column: credentials */}
           <motion.aside
             variants={itemVariants}
             className="lg:col-span-5 lg:ps-8 lg:border-s lg:border-border-rule"
           >
-            <div className="space-y-6">
-              <div>
-                <div className="eyebrow mb-2">{t("credentialsLabel")}</div>
-                <ul className="space-y-3 text-sm sm:text-base text-text-primary">
-                  <li className="flex gap-3">
-                    <span aria-hidden="true" className="font-heading text-primary-500 shrink-0 w-6">I.</span>
-                    <span>{t("credential1")}</span>
-                  </li>
-                  <li className="flex gap-3">
-                    <span aria-hidden="true" className="font-heading text-primary-500 shrink-0 w-6">II.</span>
-                    <span>{t("credential2")}</span>
-                  </li>
-                  <li className="flex gap-3">
-                    <span aria-hidden="true" className="font-heading text-primary-500 shrink-0 w-6">III.</span>
-                    <span>{t("credential3")}</span>
-                  </li>
-                </ul>
-              </div>
-
-            </div>
+            <ul className="space-y-3 text-base text-text-primary">
+              <li>{t("credential1")}</li>
+              <li>{t("credential2")}</li>
+              <li>{t("credential3")}</li>
+            </ul>
           </motion.aside>
         </motion.div>
 
-        {/* Scroll indicator */}
-        <motion.a
-          href="#about"
-          aria-label={tA11y("scrollToAbout")}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 rounded-full p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500"
-        >
-          <motion.span
-            aria-hidden="true"
-            className="block"
-            animate={{ y: [0, 6, 0] }}
-            transition={{ repeat: Infinity, duration: 2.4 }}
-          >
-            <ArrowDown className="h-5 w-5 text-text-subtle" />
-          </motion.span>
-        </motion.a>
       </Container>
     </section>
   );
