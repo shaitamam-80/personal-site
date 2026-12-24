@@ -5,7 +5,7 @@ const HEBREW = /[\u0590-\u05FF]/;
 // A Latin run: words that start with a Latin letter, joined by spaces or
 // commas, optionally preceded by a one- or two-letter Hebrew prefix and a
 // hyphen ("ה-", "ב-"). Parentheses and sentence punctuation stay outside the
-// run, so they follow the Hebrew sentence when the line wraps.
+// run unless the whole parenthetical is English (see below).
 const WORD = String.raw`[A-Za-z0-9](?:[A-Za-z0-9&+'’/_-]|\.(?=[A-Za-z0-9]))*`;
 const RUN = new RegExp(
   String.raw`(?<=^|[\s(])([\u0590-\u05FF]{1,2}-)?([A-Za-z]` +
@@ -14,6 +14,10 @@ const RUN = new RegExp(
   "g",
 );
 const PREFIXED_NUMBER = /(?<=^|[\s(])([\u0590-\u05FF]{1,2}-\d+)/g;
+// A whole parenthetical in English, "(PubMed, Embase, Cochrane Library)":
+// isolate it with its parentheses, so when it wraps each line reads as
+// English, "(PubMed, Embase," then "Cochrane Library)".
+const ENGLISH_PARENTHETICAL = /\(([A-Za-z][^()\u0590-\u05FF]*)\)/g;
 
 /**
  * Hebrew text with English in it: isolates each English run (<bdi>) so
@@ -27,6 +31,13 @@ export default function BidiText({ text }: { text: string }): ReactNode {
   const parts: ReactNode[] = [];
   let last = 0;
   const matches = [
+    ...[...text.matchAll(ENGLISH_PARENTHETICAL)].map((m) => ({
+      index: m.index ?? 0,
+      length: m[0].length,
+      prefix: "",
+      body: m[0],
+      latin: true,
+    })),
     ...[...text.matchAll(RUN)].map((m) => ({
       index: m.index ?? 0,
       length: m[0].length,
@@ -41,7 +52,7 @@ export default function BidiText({ text }: { text: string }): ReactNode {
       body: m[1],
       latin: false,
     })),
-  ].sort((a, b) => a.index - b.index);
+  ].sort((a, b) => a.index - b.index || b.length - a.length);
 
   matches.forEach((m, i) => {
     if (m.index < last) return;
