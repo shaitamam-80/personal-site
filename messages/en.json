@@ -82,7 +82,7 @@
         "years": "2012"
       },
       {
-        "title": "Paramedic certificate (active licence)",
+        "title": "Paramedic certificate (active license)",
         "place": "Magen David Adom",
         "years": "2010"
       }
@@ -103,7 +103,7 @@
     "subtitle": "Pick a topic from a published review to see which framework fits and why.",
     "pickLabel": "Sample topics from real systematic reviews",
     "emptyState": "← Pick a topic to see how RefDesk decomposes it.",
-    "disclaimer": "Prepared example. In RefDesk, the system analyses your own question.",
+    "disclaimer": "Prepared example. In RefDesk, the system analyzes your own question.",
     "ctaInRefDesk": "Go to RefDesk",
     "example1Topic": "GH treatment in pediatric Down syndrome",
     "example1Rationale": "Comparing an intervention against a control in a defined population: the canonical PICO setup.",
@@ -153,7 +153,7 @@
       "title": "Accessibility statement",
       "body": [
         "This site was built with the aim of meeting WCAG 2.1 level AA.",
-        "What the site does: full keyboard navigation and a skip-to-content link, a clear heading structure, labels for links and icons, checked text colour contrast, right-to-left Hebrew and English, dark mode, and respect for the device's \"reduce motion\" setting.",
+        "What the site does: full keyboard navigation and a skip-to-content link, a clear heading structure, labels for links and icons, checked text color contrast, right-to-left Hebrew and English, dark mode, and respect for the device's \"reduce motion\" setting.",
         "The site has not been audited by an outside party, and some parts may not be fully accessible.",
         "If you run into an accessibility problem, please write to me and I will fix it:"
       ]
