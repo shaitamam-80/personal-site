@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { motion, type Variants } from "motion/react";
 import Container from "@/components/ui/Container";
+import { REFDESK } from "@/lib/constants";
 
 const containerVariants: Variants = {
   hidden: {},
@@ -18,6 +19,7 @@ const itemVariants: Variants = {
 
 export default function Hero() {
   const t = useTranslations("hero");
+  const tA11y = useTranslations("a11y");
 
   return (
     <section className="relative overflow-hidden bg-surface">
@@ -50,17 +52,24 @@ export default function Hero() {
               <p className="text-base sm:text-lg text-text-muted leading-relaxed mb-10">
                 {t("tagline")}
               </p>
-              <a
-                href="#contact"
-                className="group inline-flex items-center gap-3 text-base font-medium text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-4 focus-visible:ring-offset-bone-100 dark:focus-visible:ring-offset-ink-700 rounded-sm"
-              >
-                <span className="border-b border-primary-600/40 group-hover:border-primary-600 pb-0.5 transition-colors">
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+                <a
+                  href={REFDESK.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${t("ctaRefdesk")} (${tA11y("openInNewTab")})`}
+                  className="inline-flex items-center gap-2 rounded-xl bg-primary-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors duration-200 ease-out hover:bg-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2"
+                >
+                  {t("ctaRefdesk")}
+                  <span aria-hidden="true" className="rtl:rotate-180">→</span>
+                </a>
+                <a
+                  href="#contact"
+                  className="text-base font-medium text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 border-b border-primary-600/40 hover:border-primary-600 pb-0.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-4 rounded-sm"
+                >
                   {t("cta")}
-                </span>
-                <span aria-hidden="true" className="rtl:rotate-180 transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1">
-                  →
-                </span>
-              </a>
+                </a>
+              </div>
             </motion.div>
           </div>
 

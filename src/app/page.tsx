@@ -13,9 +13,9 @@ export default function Home() {
       <Header />
       <main id="main" tabIndex={-1} className="focus:outline-none">
         <Hero />
-        <About />
-        <Expertise />
         <Tools />
+        <Expertise />
+        <About />
         <Publications />
         <Contact />
       </main>
