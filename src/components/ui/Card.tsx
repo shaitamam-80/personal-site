@@ -51,13 +51,13 @@ export default function Card({
     </>
   );
 
-  const baseClasses = `group block rounded-2xl border p-6 shadow-sm transition-all hover:shadow-md hover:-translate-y-1 ${surface}`;
+  const baseClasses = `group block rounded-2xl border p-6 shadow-sm ${surface}`;
 
   if (href) {
     return (
       <a
         href={href}
-        className={`${baseClasses} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-gray-950`}
+        className={`${baseClasses} transition-shadow duration-200 ease-out hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-gray-950`}
       >
         {content}
       </a>

@@ -137,7 +137,7 @@ function ActiveBreakdown({ example }: { example: Example }) {
                 <span className="font-heading text-2xl font-bold text-primary-500 leading-none">
                   {entry.letter}
                 </span>
-                <span className="text-[10px] uppercase tracking-wider text-text-subtle mt-1">
+                <span className="text-xs text-text-subtle mt-1">
                   {entry.field}
                 </span>
               </dt>
@@ -212,7 +212,7 @@ export default function PicoDemo() {
 
       {/* Topic selector chips */}
       <div className="mb-5">
-        <div className="text-xs uppercase tracking-widest text-text-subtle mb-2">
+        <div className="text-sm text-text-subtle mb-2">
           {t("pickLabel")}
         </div>
         <div className="flex flex-wrap gap-2">

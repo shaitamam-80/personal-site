@@ -42,15 +42,12 @@ export default function About() {
             <h2 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight text-ink-700 dark:text-bone-50">
               {t("heading")}
             </h2>
-            <div aria-hidden="true" className="editorial-fleuron mt-6">
-              ❖
-            </div>
           </div>
         </ScrollReveal>
 
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16 max-w-6xl mx-auto">
           <ScrollReveal delay={0.1} className="lg:col-span-7">
-            <p className="dropcap text-lg sm:text-xl text-text-primary leading-relaxed mb-6">
+            <p className="text-lg text-text-primary leading-relaxed mb-6">
               {t("paragraph1")}
             </p>
             <p className="text-lg text-text-muted leading-relaxed mb-10">

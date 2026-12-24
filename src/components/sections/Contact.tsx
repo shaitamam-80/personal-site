@@ -47,7 +47,7 @@ export default function Contact() {
     <section id="contact" className="py-20 bg-gray-50 dark:bg-gray-900/50">
       <Container>
         <ScrollReveal>
-          <SectionHeading title={t("heading")} subtitle={t("subtitle")} fleuron />
+          <SectionHeading title={t("heading")} subtitle={t("subtitle")} />
         </ScrollReveal>
 
         <ScrollReveal delay={0.1}>

@@ -147,41 +147,18 @@ body {
   );
 }
 
-.editorial-fleuron {
-  display: block;
-  text-align: center;
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  color: var(--color-primary-500);
-  opacity: 0.7;
-  line-height: 1;
-}
-
 .eyebrow {
   font-family: var(--font-body);
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--color-primary-600);
 }
 
-/* Hebrew has no capitals and reads badly with spaced letters */
-:lang(he) .eyebrow,
+/* Hebrew reads badly with tightened or spaced letters */
+:lang(he) .tracking-tight,
 :lang(he) .tracking-wider,
 :lang(he) .tracking-widest {
   letter-spacing: 0;
-}
-
-.dropcap::first-letter {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 4.5rem;
-  line-height: 0.85;
-  float: inline-start;
-  padding-inline-end: 0.5rem;
-  padding-block-start: 0.25rem;
-  color: var(--color-primary-600);
 }
 
 @media (prefers-reduced-motion: reduce) {
