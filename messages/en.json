@@ -61,7 +61,7 @@
       {
         "title": "Paramedic and Senior Instructor",
         "place": "Magen David Adom",
-        "years": ""
+        "years": "2007–2012"
       }
     ],
     "educationHeading": "Education",
@@ -87,7 +87,7 @@
         "years": "2010"
       }
     ],
-    "paragraph3": "Today I am Knowledge Management & Information Systems Manager at Hava Zingboim. Alongside that, I am building RefDesk and, on a limited scale, support selected research projects that interest me."
+    "paragraph3": "Today I am Knowledge Management & Information Systems Manager at Hava Zingboim. Alongside that, I am building RefDesk and, on a limited scale, support challenging research projects that call for methodological depth."
   },
   "tools": {
     "heading": "The System I Built",
@@ -123,7 +123,7 @@
   },
   "contact": {
     "heading": "Contact",
-    "subtitle": "Available on a limited scale for methodological support of selected research projects that interest me, talks for research teams, and enquiries about RefDesk beta access or collaboration around the product.",
+    "subtitle": "Available on a limited scale for methodological support of selected research projects, talks for research teams, and enquiries about RefDesk beta access or collaboration around the product.",
     "emailLabel": "Email",
     "phoneLabel": "Phone"
   },
