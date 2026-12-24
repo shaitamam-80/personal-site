@@ -14,7 +14,7 @@ function EntryList({ heading, entries }: { heading: string; entries: Entry[] }) 
             <div className="font-medium text-text-primary">{e.title}</div>
             <div className="text-text-muted">{e.place}</div>
             {e.years && (
-              <div className="text-text-subtle tabular-nums" dir="ltr">
+              <div className="text-text-subtle tabular-nums">
                 {e.years}
               </div>
             )}

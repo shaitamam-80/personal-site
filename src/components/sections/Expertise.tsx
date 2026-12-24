@@ -25,7 +25,7 @@ export default function Expertise() {
           {EXPERTISE.map((key, i) => {
             const Icon = EXPERTISE_ICONS[key];
             return (
-              <ScrollReveal key={key} delay={i * 0.08}>
+              <ScrollReveal key={key} delay={i * 0.08} className="h-full">
                 <Card
                   icon={<Icon className="h-6 w-6" aria-hidden="true" />}
                   title={t(`${key}.title`)}
