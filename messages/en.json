@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Shai Tamam | Systematic Review Methodology and AI Tools for Research",
+    "title": "Shai Tamam | Systematic Review Methodology & AI Research Tools",
     "description": "Shai Tamam, senior medical information specialist: systematic review methodology, systematic literature searching and AI in the review process. Developer of RefDesk."
   },
   "a11y": {
@@ -19,24 +19,24 @@
   },
   "hero": {
     "name": "Shai Tamam",
-    "title": "Senior Medical Information Specialist and Developer of AI Tools for Systematic Reviews",
-    "tagline": "The quality of a systematic review is set before a single article is read: in the question, the methodological framework and the precision of the search. I support selected research projects aimed at publication, and I am building RefDesk, a platform that builds strict methodological rules into an AI-based workflow.",
-    "cta": "Get in touch",
-    "credential1": "10+ years in academic libraries and HealthTech",
-    "credential2": "Methodology partner on 4 peer-reviewed systematic reviews (PubMed)",
-    "credential3": "Clinical background as a certified paramedic (active licence)",
-    "ctaRefdesk": "Discover RefDesk"
+    "title": "Senior Medical Information Specialist & Builder of AI Tools for Systematic Reviews",
+    "tagline": "The quality of a systematic review is determined before a single paper is read: in the research question, the methodological framework, and the precision of the search. I advise select research teams on publication-grade reviews, and build RefDesk, a platform that embeds strict methodological rules into an AI-assisted workflow.",
+    "cta": "Contact",
+    "credential1": "10+ years across academic medical libraries and HealthTech",
+    "credential2": "Methodological co-author on 4 peer-reviewed systematic reviews (PubMed)",
+    "credential3": "Clinical background as a licensed paramedic (active license)",
+    "ctaRefdesk": "Explore RefDesk"
   },
   "about": {
     "heading": "About",
-    "paragraph1": "I work where clinical practice, information science and artificial intelligence meet.",
-    "paragraph2": "I started in the field as a paramedic and senior instructor at Magen David Adom, and went on to a decade of medical information work and systematic reviews in academia and industry. I set up the systematic review service at Ben-Gurion University's medical library, headed the training and consultation unit of the Library of Life Sciences and Medicine at Tel Aviv University, developed a digital course on systematic searching for the Israel Medical Association for residents in the basic sciences, and at MDI Health Technologies worked on knowledge management and built an AI-based workflow for literature screening.",
+    "paragraph1": "I work at the intersection of clinical practice, information science, and artificial intelligence.",
+    "paragraph2": "I started in the field as a paramedic and senior instructor at Magen David Adom, before spending a decade in medical information services and systematic review methodology in academia and industry. I established the systematic review service at the Ben-Gurion University Medical Library, headed the Instruction & Reference section at Tel Aviv University's Life Sciences and Medicine Library, developed a digital systematic-search course for medical residents for the Israel Medical Association (IMA), and at MDI Health Technologies worked on knowledge management and built an AI-assisted literature screening workflow.",
     "experienceHeading": "Experience",
     "experience": [
       {
         "title": "Knowledge Management & Information Systems Manager",
         "place": "Hava Zingboim",
-        "years": "2026–present"
+        "years": "2026–Present"
       },
       {
         "title": "Medical Information Analyst",
@@ -44,22 +44,22 @@
         "years": "2022–2025"
       },
       {
-        "title": "Head of Training and Consultation",
-        "place": "Tel Aviv University, Library of Life Sciences and Medicine",
+        "title": "Head of Instruction & Reference",
+        "place": "Life Sciences & Medicine Library, Tel Aviv University",
         "years": "2020–2022"
       },
       {
-        "title": "Medical Information Specialist and Systematic Review Lead",
-        "place": "Ben-Gurion University, Medical Library",
+        "title": "Medical Information Specialist & Systematic Reviews Lead",
+        "place": "Medical Library, Ben-Gurion University",
         "years": "2015–2020"
       },
       {
-        "title": "Paramedic Team Lead",
+        "title": "Paramedic Team Leader",
         "place": "Advanced Emergency Solutions",
         "years": "2012–2015"
       },
       {
-        "title": "Paramedic and Senior Instructor",
+        "title": "Paramedic & Senior Instructor",
         "place": "Magen David Adom (started as a volunteer in 1995)",
         "years": "2007–2012"
       }
@@ -87,16 +87,16 @@
         "years": "2010"
       }
     ],
-    "paragraph3": "Today I am Knowledge Management & Information Systems Manager at Hava Zingboim. Alongside that, I am building RefDesk and, on a limited scale, support challenging research projects that call for methodological depth."
+    "paragraph3": "Today, I serve as Knowledge Management & Information Systems Manager at Hava Zingboim. Alongside my role, I build RefDesk and take on a limited number of challenging research projects that require deep methodological rigor."
   },
   "tools": {
-    "heading": "The System I Built",
-    "subtitle": "RefDesk: from a research idea to a screened list of articles",
+    "heading": "What I Built",
+    "subtitle": "RefDesk: from research idea to a screened literature list",
     "productName": "RefDesk",
-    "description": "Familiar screening tools come in once there is already a question and a list of articles. RefDesk starts earlier, at the stage where the quality of the review is set, and guides researchers through four stages end to end: framing the research question and matching a framework (out of 15 frameworks, not everything is PICO), live literature mapping, building search strings for 8 database interfaces with MeSH term validation, and title and abstract screening documented according to PRISMA.",
-    "betaBadge": "Closed beta, invitation only",
-    "cta": "Learn more and request beta access",
-    "principle": "The guiding principle: a language model drafts and suggests, fixed rules and external sources check, and researchers decide."
+    "description": "Established screening tools enter the picture only after you already have a question and a set of results. RefDesk starts earlier, where review quality is actually decided, guiding researchers end to end across four stages: framing the research question and selecting the right framework (across 15 frameworks, not everything is PICO), live literature mapping, building syntax-checked search strings for 8 database interfaces with validated MeSH terms, and title/abstract screening with PRISMA-ready documentation.",
+    "betaBadge": "Closed beta, invite only",
+    "cta": "Learn more & request beta access",
+    "principle": "The core principle: the language model drafts and proposes, deterministic rules and external sources verify, and researchers decide."
   },
   "picoDemo": {
     "heading": "Example: how RefDesk breaks down a question",
@@ -113,8 +113,8 @@
     "example3Rationale": "No intervention here. We're studying an exposure–outcome association, so PEO is the right frame, not PICO."
   },
   "publications": {
-    "heading": "Publications",
-    "subtitle": "4 peer-reviewed systematic reviews and meta-analyses in which I took part as methodology partner",
+    "heading": "Peer-Reviewed Publications",
+    "subtitle": "4 peer-reviewed systematic reviews and meta-analyses as methodological co-author",
     "pub1Title": "GH treatment in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub2Title": "GHRH-GH-IGF1 axis in pediatric Down syndrome: a systematic review and mini meta-analysis",
     "pub3Title": "The association between overactive bladder and fibromyalgia: a systematic review and meta-analysis",
@@ -123,7 +123,7 @@
   },
   "contact": {
     "heading": "Contact",
-    "subtitle": "Available on a limited scale for methodological support of selected research projects, talks for research teams, and enquiries about RefDesk beta access or collaboration around the product.",
+    "subtitle": "Available on a selective basis for methodological consulting on systematic reviews, talks for research teams, and inquiries regarding RefDesk beta access or product collaborations.",
     "emailLabel": "Email",
     "phoneLabel": "Phone"
   },
@@ -135,15 +135,15 @@
     "privacy": "Privacy"
   },
   "expertise": {
-    "heading": "How I work",
-    "subtitle": "Two complementary tracks: hands-on research support and building research tools",
+    "heading": "How I Work",
+    "subtitle": "Two complementary tracks: hands-on review methodology and building research tools",
     "systematicReviews": {
-      "title": "Methodological support for systematic reviews (selected projects)",
-      "description": "Close work with research teams and clinicians aiming to publish in leading journals. The support focuses on the foundations where reviews fail: sharpening the research question and choosing the right framework, documented and reproducible search strategies in core databases (PubMed, Embase, Scopus, PsycINFO, Cochrane Library), planning systematic and scoping reviews, and full PRISMA reporting."
+      "title": "Methodological Consulting for Systematic Reviews (Select Projects)",
+      "description": "Close collaboration with clinical and academic research teams aiming for peer-reviewed publication. The work focuses on the stages where reviews typically break down: refining the research question and choosing the appropriate framework, designing documented and reproducible search strategies across core databases (PubMed, Embase, Scopus, PsycINFO, Cochrane Library), planning systematic and scoping reviews, and full PRISMA reporting."
     },
     "aiReviews": {
-      "title": "AI and methodology in literature processing",
-      "description": "Developing and implementing AI-based workflows for literature screening, data extraction and research mapping, in an architecture that separates drafting from deciding. The focus is on automated checks, source verification and keeping human judgement in every inclusion or exclusion decision, as applied in RefDesk and in workflows I built in HealthTech."
+      "title": "AI & Methodology in Literature Processing",
+      "description": "Designing and implementing AI-assisted workflows for literature screening, data extraction, and evidence mapping, built on an architecture that separates drafting from decision-making. The focus is on automated validation, source verification, and preserving human judgment for every inclusion or exclusion decision, as applied in RefDesk and in my work in HealthTech."
     }
   },
   "legal": {
