@@ -172,7 +172,7 @@ function ActiveBreakdown({ example }: { example: Example }) {
           href={REFDESK.url}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`$<BidiText text={t("ctaInRefDesk")} /> (${tA11y("openInNewTab")})`}
+          aria-label={`${t("ctaInRefDesk")} (${tA11y("openInNewTab")})`}
           className="group inline-flex items-center gap-1.5 rounded-md text-sm font-medium text-refdesk-600 hover:text-refdesk-700 dark:text-refdesk-400 dark:hover:text-refdesk-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-refdesk-500 focus-visible:ring-offset-2 focus-visible:ring-offset-bone-50 dark:focus-visible:ring-offset-ink-700 px-2 py-1 transition-colors whitespace-nowrap"
         >
           <BidiText text={t("ctaInRefDesk")} />
