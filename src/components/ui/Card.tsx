@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import BidiText from "@/components/ui/BidiText";
 
 interface CardProps {
   icon: React.ReactNode;
@@ -32,9 +33,9 @@ export default function Card({
       >
         {icon}
       </div>
-      <h3 className="font-heading text-lg font-semibold mb-2">{title}</h3>
+      <h3 className="font-heading text-lg font-semibold mb-2"><BidiText text={title} /></h3>
       <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
-        {description}
+        <BidiText text={description} />
       </p>
       {cta && (
         <span

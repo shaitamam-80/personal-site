@@ -39,9 +39,9 @@ html.dark {
   --color-primary-50:  #F0F7F7;
   --color-primary-100: #DCEDEE;
   --color-primary-200: #BEDDDF;
-  --color-primary-300: #8EC5C8;
-  --color-primary-400: #5FA8AD;
-  --color-primary-500: #1A6B71;
+  --color-primary-300: #80CBC4;
+  --color-primary-400: #4DB6AC;
+  --color-primary-500: #1F7F85;
   --color-primary-600: #0F5156;
   --color-primary-700: #0B3D41;
   --color-primary-800: #082F32;
@@ -182,6 +182,10 @@ body {
   font-size: 0.875rem;
   font-weight: 700;
   color: var(--color-primary-600);
+}
+
+html.dark .eyebrow {
+  color: var(--color-primary-400);
 }
 
 /* Hebrew reads badly with tightened or spaced letters */

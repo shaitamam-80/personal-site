@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { motion, type Variants } from "motion/react";
 import Container from "@/components/ui/Container";
 import { REFDESK } from "@/lib/constants";
+import BidiText from "@/components/ui/BidiText";
 
 const containerVariants: Variants = {
   hidden: {},
@@ -46,11 +47,11 @@ export default function Hero() {
 
             <motion.div variants={itemVariants} className="max-w-xl">
               <p className="font-heading text-xl sm:text-2xl font-medium text-primary-600 dark:text-primary-400 mb-6 leading-snug">
-                {t("title")}
+                <BidiText text={t("title")} />
               </p>
               <div aria-hidden="true" className="editorial-rule mb-6" />
               <p className="text-base sm:text-lg text-text-muted leading-relaxed mb-10">
-                {t("tagline")}
+                <BidiText text={t("tagline")} />
               </p>
               <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
                 <a
@@ -58,7 +59,7 @@ export default function Hero() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${t("ctaRefdesk")} (${tA11y("openInNewTab")})`}
-                  className="inline-flex items-center gap-2 rounded-btn bg-primary-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors duration-200 ease-out hover:bg-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2"
+                  className="inline-flex items-center gap-2 rounded-btn bg-primary-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors duration-200 ease-out hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2"
                 >
                   {t("ctaRefdesk")}
                   <span aria-hidden="true" className="rtl:rotate-180">→</span>
@@ -79,9 +80,9 @@ export default function Hero() {
             className="lg:col-span-5 lg:ps-8 lg:border-s lg:border-border-rule"
           >
             <ul className="space-y-3 text-base text-text-primary">
-              <li>{t("credential1")}</li>
-              <li>{t("credential2")}</li>
-              <li>{t("credential3")}</li>
+              <li><BidiText text={t("credential1")} /></li>
+              <li><BidiText text={t("credential2")} /></li>
+              <li><BidiText text={t("credential3")} /></li>
             </ul>
           </motion.aside>
         </motion.div>
