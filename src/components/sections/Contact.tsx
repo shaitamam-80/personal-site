@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { Mail, Phone, MessageCircle, Linkedin } from "lucide-react";
+import { Mail, Linkedin } from "lucide-react";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 import ScrollReveal from "@/components/ui/ScrollReveal";
@@ -19,20 +19,6 @@ export default function Contact() {
       label: t("emailLabel"),
       value: SITE_CONFIG.email,
       external: false,
-    },
-    {
-      href: `tel:${SITE_CONFIG.phone}`,
-      icon: Phone,
-      label: t("phoneLabel"),
-      value: SITE_CONFIG.phone,
-      external: false,
-    },
-    {
-      href: SITE_CONFIG.whatsapp,
-      icon: MessageCircle,
-      label: "WhatsApp",
-      value: SITE_CONFIG.phone,
-      external: true,
     },
     {
       href: SITE_CONFIG.linkedin,

@@ -29,7 +29,6 @@ export default function About() {
   const t = useTranslations("about");
   const experience = t.raw("experience") as Entry[];
   const education = t.raw("education") as Entry[];
-  const activity = t.raw("activity") as string[];
 
   return (
     <section
@@ -50,18 +49,12 @@ export default function About() {
             <p className="text-lg text-text-primary leading-relaxed mb-6">
               {t("paragraph1")}
             </p>
-            <p className="text-lg text-text-muted leading-relaxed mb-10">
+            <p className="text-lg text-text-muted leading-relaxed mb-6">
               {t("paragraph2")}
             </p>
-
-            <div aria-hidden="true" className="editorial-rule mb-8" />
-
-            <h3 className="eyebrow mb-4">{t("activityHeading")}</h3>
-            <ul className="space-y-3 list-disc ps-5 text-base text-text-muted leading-relaxed marker:text-primary-500">
-              {activity.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+            <p className="text-lg text-text-muted leading-relaxed">
+              {t("paragraph3")}
+            </p>
           </ScrollReveal>
 
           <ScrollReveal delay={0.2} className="lg:col-span-5">

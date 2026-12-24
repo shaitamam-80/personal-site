@@ -10,9 +10,9 @@ export const SITE_CONFIG = {
 } as const;
 
 export const NAV_ITEMS = [
-  "about",
-  "expertise",
   "tools",
+  "expertise",
+  "about",
   "publications",
   "contact",
 ] as const;

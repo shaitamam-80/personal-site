@@ -24,17 +24,12 @@ export default function Tools() {
           <div className="mx-auto max-w-4xl">
 
             <div>
-              <p className="text-base text-text-muted mb-3">
-                <span className="font-semibold text-text-primary">{t("productName")}</span>
-                {" · "}
-                {t("betaBadge")}
-              </p>
-
-              <h3 className="font-heading text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-4">
-                {t("tagline")}
-              </h3>
+              <p className="text-base text-text-muted mb-4">{t("betaBadge")}</p>
               <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl">
                 {t("description")}
+              </p>
+              <p className="mt-4 text-base sm:text-lg font-medium text-text-primary leading-relaxed max-w-3xl">
+                {t("principle")}
               </p>
 
               <div className="my-10 h-px bg-gray-200 dark:bg-gray-700" />
