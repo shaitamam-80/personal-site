@@ -24,7 +24,7 @@ export default function Tools() {
           <div className="mx-auto max-w-4xl">
 
             <div>
-              <p className="text-base text-text-muted mb-4">{t("betaBadge")}</p>
+              <p className="text-base font-medium text-refdesk-700 dark:text-refdesk-300 mb-4">{t("betaBadge")}</p>
               <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl">
                 {t("description")}
               </p>
@@ -45,7 +45,7 @@ export default function Tools() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${t("cta")} (${tA11y("openInNewTab")})`}
-                  className="inline-flex items-center gap-2 rounded-xl bg-primary-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors duration-200 ease-out hover:bg-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-900"
+                  className="inline-flex items-center gap-2 rounded-btn bg-refdesk-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors duration-200 ease-out hover:bg-refdesk-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-refdesk-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-900"
                 >
                   {t("cta")}
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />

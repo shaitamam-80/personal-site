@@ -6,7 +6,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 import { SITE_CONFIG } from "@/lib/constants";
 
 const LINK_CLASSES =
-  "flex items-center gap-4 rounded-xl border border-gray-200 bg-white p-4 text-sm text-text-muted hover:border-primary-300 hover:text-primary-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 transition-colors dark:border-gray-700 dark:bg-gray-900 dark:hover:text-primary-400";
+  "flex items-center gap-4 rounded-card border border-gray-200 bg-white p-4 text-sm text-text-muted hover:border-primary-300 hover:text-primary-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 transition-colors dark:border-gray-700 dark:bg-gray-900 dark:hover:text-primary-400";
 
 export default function Contact() {
   const t = useTranslations("contact");
