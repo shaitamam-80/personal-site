@@ -16,10 +16,7 @@ export default function Publications() {
     >
       <Container>
         <ScrollReveal>
-          <SectionHeading
-            title={t("heading")}
-            subtitle={t("subtitle")}
-          />
+          <SectionHeading title={t("heading")} subtitle={t("subtitle")} />
         </ScrollReveal>
 
         <div className="max-w-3xl mx-auto">
@@ -27,43 +24,48 @@ export default function Publications() {
             {PUBLICATIONS.map((pub, i) => (
               <ScrollReveal key={pub.doi} delay={i * 0.08}>
                 <li className="flex gap-5 sm:gap-7">
-
                   {/* Citation body */}
                   <article className="flex-1 border-s border-border-rule ps-5 sm:ps-7">
-                    {/* Authors line — typeset like a real citation */}
-                    <p className="text-sm text-text-muted leading-relaxed mb-2">
-                      {pub.authors.map((author, j) => (
-                        <span key={`${author.name}-${j}`}>
-                          {author.highlight ? (
-                            <strong className="text-primary-700 dark:text-primary-400 font-semibold">
-                              {author.name}
-                            </strong>
-                          ) : (
-                            author.name
-                          )}
-                          {j < pub.authors.length - 1 ? ", " : "."}
+                    {/* English citation: keep LTR punctuation order, right-aligned on the Hebrew page */}
+                    <div dir="ltr" lang="en" className="rtl:text-right">
+                      <p className="text-sm text-text-muted leading-relaxed mb-2">
+                        {pub.authors.map((author, j) => (
+                          <span key={`${author.name}-${j}`}>
+                            {author.highlight ? (
+                              <strong className="text-primary-700 dark:text-primary-400 font-semibold">
+                                {author.name}
+                              </strong>
+                            ) : (
+                              author.name
+                            )}
+                            {j < pub.authors.length - 1
+                              ? ", "
+                              : author.name.endsWith(".")
+                                ? ""
+                                : "."}
+                          </span>
+                        ))}
+                      </p>
+
+                      {/* Article title */}
+                      <h3 className="font-heading text-lg sm:text-xl font-semibold text-ink-700 dark:text-bone-50 leading-snug mb-3">
+                        {t(pub.titleKey)}
+                      </h3>
+
+                      {/* Journal, year, volume and pages */}
+                      <p className="text-sm text-text-muted leading-relaxed">
+                        <em className="font-heading not-italic font-medium text-ink-700 dark:text-bone-100">
+                          {pub.journal}
+                        </em>
+                        <span className="text-text-subtle">
+                          {" · "}
+                          {pub.year}
+                          {" · "}Vol.&nbsp;{pub.volume}
+                          {" · pp. "}
+                          {pub.pages}
                         </span>
-                      ))}
-                    </p>
-
-                    {/* Article title — display serif, the typographic centerpiece */}
-                    <h3 className="font-heading text-lg sm:text-xl font-semibold text-ink-700 dark:text-bone-50 leading-snug mb-3">
-                      {t(pub.titleKey)}
-                    </h3>
-
-                    {/* Journal citation — italic journal name, formatted volume */}
-                    <p className="text-sm text-text-muted leading-relaxed">
-                      <em className="font-heading not-italic font-medium text-ink-700 dark:text-bone-100">
-                        {pub.journal}
-                      </em>
-                      <span className="text-text-subtle">
-                        {" · "}
-                        {pub.year}
-                        {" · "}Vol.&nbsp;{pub.volume}
-                        {" · pp. "}
-                        {pub.pages}
-                      </span>
-                    </p>
+                      </p>
+                    </div>
 
                     {/* Action row */}
                     <div className="mt-3 flex items-center gap-5 text-sm">
@@ -75,7 +77,10 @@ export default function Publications() {
                         className="-mx-2 inline-flex items-center gap-1.5 rounded px-2 py-2 font-medium text-primary-600 hover:text-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 dark:text-primary-400 dark:hover:text-primary-300 transition-colors"
                       >
                         {t("viewOnPubMed")}
-                        <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                        <ExternalLink
+                          className="h-3.5 w-3.5"
+                          aria-hidden="true"
+                        />
                       </a>
                       <a
                         href={`https://doi.org/${pub.doi}`}

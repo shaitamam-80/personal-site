@@ -51,7 +51,7 @@ export default function Card({
     </>
   );
 
-  const baseClasses = `group block rounded-2xl border p-6 shadow-sm ${surface}`;
+  const baseClasses = `group block h-full rounded-2xl border p-6 shadow-sm ${surface}`;
 
   if (href) {
     return (
