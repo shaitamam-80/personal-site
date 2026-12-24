@@ -21,7 +21,7 @@ export default async function NotFound() {
             <p className="text-lg text-text-muted mb-8">{t("notFound.body")}</p>
             <a
               href={localePath(locale, "/")}
-              className="inline-flex items-center rounded-btn bg-primary-600 px-5 py-2.5 font-medium text-white hover:bg-primary-700"
+              className="inline-flex items-center rounded-btn bg-primary-600 px-5 py-2.5 font-medium text-white hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-600"
             >
               {t("backHome")}
             </a>

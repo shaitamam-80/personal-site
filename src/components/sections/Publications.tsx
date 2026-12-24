@@ -25,9 +25,12 @@ export default function Publications() {
               <ScrollReveal key={pub.doi} delay={i * 0.08}>
                 <li className="flex gap-5 sm:gap-7">
                   {/* Citation body */}
-                  <article className="flex-1 border-s border-border-rule ps-5 sm:ps-7">
-                    {/* English citation: keep LTR punctuation order, right-aligned on the Hebrew page */}
-                    <div dir="ltr" lang="en" className="rtl:text-right">
+                  <article
+                    dir="ltr"
+                    className="flex-1 border-s border-border-rule ps-5 sm:ps-7 text-left"
+                  >
+                    {/* English citation: left-aligned on both pages, like a bibliography */}
+                    <div lang="en">
                       <p className="text-sm text-text-muted leading-relaxed mb-2">
                         {pub.authors.map((author, j) => (
                           <span key={`${author.name}-${j}`}>
@@ -74,6 +77,7 @@ export default function Publications() {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${t("viewOnPubMed")} (${tA11y("openInNewTab")})`}
+                        dir="auto"
                         className="-mx-2 inline-flex items-center gap-1.5 rounded px-2 py-2 font-medium text-primary-600 hover:text-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 dark:text-primary-400 dark:hover:text-primary-300 transition-colors"
                       >
                         {t("viewOnPubMed")}

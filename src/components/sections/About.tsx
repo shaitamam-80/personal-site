@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import Container from "@/components/ui/Container";
 import ScrollReveal from "@/components/ui/ScrollReveal";
+import BidiText from "@/components/ui/BidiText";
 
 type Entry = { title: string; place: string; years: string };
 
@@ -11,8 +12,8 @@ function EntryList({ heading, entries }: { heading: string; entries: Entry[] }) 
       <ul className="space-y-4">
         {entries.map((e) => (
           <li key={`${e.title}-${e.years}`} className="text-sm leading-snug">
-            <div className="font-medium text-text-primary">{e.title}</div>
-            <div className="text-text-muted">{e.place}</div>
+            <div className="font-medium text-text-primary"><BidiText text={e.title} /></div>
+            <div className="text-text-muted"><BidiText text={e.place} /></div>
             {e.years && (
               <div className="text-text-subtle tabular-nums">
                 {e.years}
@@ -47,13 +48,13 @@ export default function About() {
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16 max-w-6xl mx-auto">
           <ScrollReveal delay={0.1} className="lg:col-span-7">
             <p className="text-lg text-text-primary leading-relaxed mb-6">
-              {t("paragraph1")}
+              <BidiText text={t("paragraph1")} />
             </p>
             <p className="text-lg text-text-muted leading-relaxed mb-6">
-              {t("paragraph2")}
+              <BidiText text={t("paragraph2")} />
             </p>
             <p className="text-lg text-text-muted leading-relaxed">
-              {t("paragraph3")}
+              <BidiText text={t("paragraph3")} />
             </p>
           </ScrollReveal>
 

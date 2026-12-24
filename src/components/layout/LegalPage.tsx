@@ -4,6 +4,7 @@ import Footer from "@/components/layout/Footer";
 import Container from "@/components/ui/Container";
 import { SITE_CONFIG } from "@/lib/constants";
 import { localePath, type Locale } from "@/i18n/config";
+import BidiText from "@/components/ui/BidiText";
 
 export default async function LegalPage({ kind }: { kind: "accessibility" | "privacy" }) {
   const t = await getTranslations("legal");
@@ -21,7 +22,7 @@ export default async function LegalPage({ kind }: { kind: "accessibility" | "pri
             </h1>
             <div className="space-y-4 text-lg leading-relaxed text-text-primary">
               {body.map((para) => (
-                <p key={para}>{para}</p>
+                <p key={para}><BidiText text={para} /></p>
               ))}
               <p>
                 <a

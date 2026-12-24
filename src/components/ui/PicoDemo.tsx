@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { motion, AnimatePresence, useReducedMotion } from "motion/react";
 import { Sparkles, ArrowRight } from "lucide-react";
 import { REFDESK } from "@/lib/constants";
+import BidiText from "@/components/ui/BidiText";
 
 /*
  * Interactive PICO demo — the "show, don't tell" component.
@@ -117,7 +118,7 @@ function ActiveBreakdown({ example }: { example: Example }) {
           {example.framework}
         </span>
         <p className="text-xs text-text-muted leading-snug flex-1">
-          {t(example.rationaleKey)}
+          <BidiText text={t(example.rationaleKey)} />
         </p>
       </div>
 
@@ -166,15 +167,15 @@ function ActiveBreakdown({ example }: { example: Example }) {
 
       {/* CTA to RefDesk */}
       <div className="border-t border-border-rule p-4 flex items-center justify-between gap-3 bg-bone-50 dark:bg-ink-700/40">
-        <p className="text-xs text-text-subtle">{t("disclaimer")}</p>
+        <p className="text-xs text-text-subtle"><BidiText text={t("disclaimer")} /></p>
         <a
           href={REFDESK.url}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`${t("ctaInRefDesk")} (${tA11y("openInNewTab")})`}
+          aria-label={`$<BidiText text={t("ctaInRefDesk")} /> (${tA11y("openInNewTab")})`}
           className="group inline-flex items-center gap-1.5 rounded-md text-sm font-medium text-refdesk-600 hover:text-refdesk-700 dark:text-refdesk-400 dark:hover:text-refdesk-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-refdesk-500 focus-visible:ring-offset-2 focus-visible:ring-offset-bone-50 dark:focus-visible:ring-offset-ink-700 px-2 py-1 transition-colors whitespace-nowrap"
         >
-          {t("ctaInRefDesk")}
+          <BidiText text={t("ctaInRefDesk")} />
           <ArrowRight
             aria-hidden="true"
             className="h-4 w-4 rtl:rotate-180 transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5"
@@ -204,9 +205,9 @@ export default function PicoDemo() {
         </div>
         <div>
           <div className="font-heading text-lg font-semibold text-ink-700 dark:text-bone-50">
-            {t("heading")}
+            <BidiText text={t("heading")} />
           </div>
-          <p className="text-sm text-text-muted mt-0.5">{t("subtitle")}</p>
+          <p className="text-sm text-text-muted mt-0.5"><BidiText text={t("subtitle")} /></p>
         </div>
       </div>
 
@@ -230,7 +231,7 @@ export default function PicoDemo() {
                     : "border-border-rule bg-bone-100 dark:bg-ink-700 text-text-primary hover:border-refdesk-400 hover:bg-bone-200 dark:hover:bg-surface-elevated"
                 }`}
               >
-                {t(example.topicKey)}
+                <BidiText text={t(example.topicKey)} />
               </button>
             );
           })}
@@ -249,7 +250,7 @@ export default function PicoDemo() {
             exit={shouldReduceMotion ? undefined : { opacity: 0 }}
             className="rounded-card border border-dashed border-border-rule p-6 text-center text-sm text-text-subtle"
           >
-            {t("emptyState")}
+            <BidiText text={t("emptyState")} />
           </motion.div>
         )}
       </AnimatePresence>

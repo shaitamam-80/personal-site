@@ -5,6 +5,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import PicoDemo from "@/components/ui/PicoDemo";
 import { REFDESK } from "@/lib/constants";
+import BidiText from "@/components/ui/BidiText";
 
 export default function Tools() {
   const t = useTranslations("tools");
@@ -24,12 +25,12 @@ export default function Tools() {
           <div className="mx-auto max-w-4xl">
 
             <div>
-              <p className="text-base font-medium text-refdesk-700 dark:text-refdesk-300 mb-4">{t("betaBadge")}</p>
+              <p className="text-base font-medium text-refdesk-700 dark:text-refdesk-300 mb-4"><BidiText text={t("betaBadge")} /></p>
               <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl">
-                {t("description")}
+                <BidiText text={t("description")} />
               </p>
               <p className="mt-4 text-base sm:text-lg font-medium text-text-primary leading-relaxed max-w-3xl">
-                {t("principle")}
+                <BidiText text={t("principle")} />
               </p>
 
               <div className="my-10 h-px bg-gray-200 dark:bg-gray-700" />
